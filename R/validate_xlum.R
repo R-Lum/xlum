@@ -43,7 +43,7 @@ validate_xlum <- function(
     full.names = TRUE,
     pattern = "xlum_schema"),
     decreasing = TRUE)
-  versions <- .regmatches(basename(f_schema), match = "(?<=v).+(?=.xsd)")
+  versions <- .regmatches(basename(f_schema), match = "(?<=schema_).+(?=.xsd)")
 
     ## use different schema
   if (!is.null(xsd_version)) {

@@ -2,7 +2,7 @@ Package: xlum
 Type: Package
 Title: Read, Write, and Convert XLUM Data
 Version: 0.2.0.9000
-Date: 2026-10-20
+Date: 2026-12-18
 Authors@R: c(
     person("Sebastian", "Kreutzer", role = c("aut", "cre"), email = "maintainer_luminescence@r-luminescence.org", comment = c(ORCID = "0000-0002-0734-2199")),
     person("Marco", "Colombo", role = c("aut"), comment = c(ORCID = "0000-0001-6672-0623")),
@@ -19,8 +19,8 @@ BugReports: https://github.com/R-Lum/xlum/issues
 Depends: 
   R (>= 4.5)
 Imports: 
-  base64enc (>= 0.1),
-  Luminescence (>= 1.3.1.9000-4),
+  base64enc (>= 0.1-6),
+  Luminescence (>= 1.4.0),
   methods,
   utils,
   xml2 (>= 1.6.0)
